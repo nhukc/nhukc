@@ -4,9 +4,11 @@ I make computers go fast.
 
 ### Code Contributions
 
-**Linux kernel** · [HCTR2 filename encryption](https://github.com/torvalds/linux/commit/6b2a51ff03bf0c54cbc699ee85a9a49eb203ebfc) and [x86-64 / ARM64 crypto acceleration](https://lwn.net/Articles/894517/)
-
-**LLVM / Clang** · [GNU-style fallthrough attribute support](https://github.com/llvm/llvm-project/commit/1e0affb6e564b7361b0aadb38805f26deff4ecfc) and [clang-tidy macro crash fix](https://github.com/llvm/llvm-project/commit/b53e13cd43e8aacf26222186b241346484962a21)
+- Triton · Upstreamed MLIR operations for scattering and gathering data in GPU shared memory. Gluon PR #8480
+- Linux kernel · Added HCTR2 filename encryption with hardware-accelerated XCTR and POLYVAL on x86-64 and arm64. Full nine-commit series
+- GNU Binutils · Added assembler support for five RISC-V vector cryptography extensions, including Zvbc carry-less multiplication. Vector crypto patch series
+- Rayon · Proposed a full_blocking mode to prevent work-stealing deadlocks in nested thread pools. Open PR #1175
+- LLVM · Made Compiler.h usable from C so C source files could use LLVM_FALLTHROUGH. Upstream commit
 
 ### Math stuff
 
